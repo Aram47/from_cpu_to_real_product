@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Բովանդակություն · From CPU to Real Product</title>
+  <meta name="description" content="From CPU to Real Product գրքի 13 մասը և 88 գլուխը՝ որոնմամբ և PDF էջերի հղումներով։">
+  <meta property="og:title" content="Բովանդակություն · From CPU to Real Product">
+  <meta property="og:description" content="From CPU to Real Product գրքի 13 մասը և 88 գլուխը՝ որոնմամբ և PDF էջերի հղումներով։">
+  <meta property="og:image" content="https://from-cpu-to-real-product.netlify.app/assets/images/og-cover.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://from-cpu-to-real-product.netlify.app/contents.html">
+  <link rel="canonical" href="https://from-cpu-to-real-product.netlify.app/contents.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/skeuomorphism.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "From CPU to Real Product",
+    "url": "https://from-cpu-to-real-product.netlify.app/",
+    "image": "https://from-cpu-to-real-product.netlify.app/assets/images/og-cover.png",
+    "author": {
+      "@type": "Person",
+      "name": "Aram Minasyan",
+      "url": "https://from-cpu-to-real-product.netlify.app/author.html",
+      "image": "https://from-cpu-to-real-product.netlify.app/assets/images/author.webp",
+      "sameAs": [
+        "https://www.linkedin.com/in/aram47/",
+        "https://medium.com/@aram.minasyan.00"
+      ]
+    },
+    "inLanguage": ["en", "ru"],
+    "numberOfPages": 414,
+    "bookFormat": "https://schema.org/EBook",
+    "encoding": [
+      {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://from-cpu-to-real-product.netlify.app/downloads/From_CPU_to_Real_Product_EN.pdf",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://from-cpu-to-real-product.netlify.app/downloads/From_CPU_to_Real_Product_RU.pdf",
+        "inLanguage": "ru"
+      }
+    ],
+    "description": "A software engineering study guide from computer hardware fundamentals through designing, developing, deploying, and maintaining real products."
+  }
+  </script>
+</head>
+<body data-title-key="contentsTitle" data-description-key="contentsDescription">
+  <a class="skip-link" href="#main" data-i18n="skip">Անցնել բովանդակությանը</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icons/logo.svg" width="42" height="42" alt="">
+        <span class="brand-copy">
+          <span class="brand-title">From CPU to Real Product</span>
+          <span class="brand-kicker" data-i18n="brandKicker">Ուսումնական ուղեցույց</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="navOpen" aria-label="Բացել ընտրացանկը">☰</button>
+      <nav class="site-nav" id="site-nav" data-i18n-aria="navMain" aria-label="Գլխավոր ընտրացանկ">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="navHome">Գլխավոր</a></li>
+          <li><a href="book.html" data-i18n="navBook">Գրքի մասին</a></li>
+          <li><a href="contents.html" aria-current="page" data-i18n="navContents">Բովանդակություն</a></li>
+          <li><a href="author.html" data-i18n="navAuthor">Հեղինակ</a></li>
+          <li><a href="downloads.html" data-i18n="navDownloads">Ներբեռնում</a></li>
+        </ul>
+        <div class="lang-switch" role="group" data-i18n-aria="langGroup" aria-label="Կայքի լեզու">
+          <button type="button" data-lang="hy" aria-pressed="true">ՀԱՅ</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <a class="btn btn-primary" href="downloads.html" data-i18n="downloadCta">Ներբեռնել PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1 data-i18n="navContents">Բովանդակություն</h1>
+        <p data-i18n="contentsLead">Որոնեք մասի, գլխի կամ տեխնիկական տերմինի անունով։ Անգլերեն և ռուսերեն հղումները բացում են համապատասխան PDF էջը։</p>
+        <div class="search-panel">
+          <label for="contents-search" data-i18n="searchLabel">Որոնել բովանդակության մեջ</label>
+          <input id="contents-search" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Օրինակ՝ PostgreSQL, Seatline, event loop">
+          <div class="contents-toolbar">
+            <button class="btn btn-secondary" type="button" id="expand-all" data-i18n="expandAll">Բացել բոլորը</button>
+            <button class="btn btn-secondary" type="button" id="collapse-all" data-i18n="collapseAll">Փակել բոլորը</button>
+            <button class="btn btn-ghost" type="button" id="clear-search" data-i18n="clearSearch">Մաքրել որոնումը</button>
+          </div>
+        </div>
+        <div id="contents-root">
+<details class="contents-part paper-card" open>
+<summary>01 · Թիմ և արտադրանք</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>01</strong> Ընկերություն • ով ինչի համար է պատասխանատու</p><p class="chapter-pages"><span class="meta">Էջեր 12</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=12">Անգլերեն PDF, էջ 12</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=12">Ռուսերեն PDF, էջ 12</a></p></li>
+<li class=""><p class="chapter-title"><strong>02</strong> Ղեկավարներ • CEO, CTO, COO, CFO</p><p class="chapter-pages"><span class="meta">Էջեր 13</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=13">Անգլերեն PDF, էջ 13</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=13">Ռուսերեն PDF, էջ 13</a></p></li>
+<li class=""><p class="chapter-title"><strong>03</strong> Product Manager և Project Manager</p><p class="chapter-pages"><span class="meta">Էջեր 14</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=14">Անգլերեն PDF, էջ 14</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=14">Ռուսերեն PDF, էջ 14</a></p></li>
+<li class=""><p class="chapter-title"><strong>04</strong> Product Designer • գնման սցենար</p><p class="chapter-pages"><span class="meta">Էջեր 15–43</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=15">Անգլերեն PDF, էջ 15</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=15">Ռուսերեն PDF, էջ 15</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>04.1</strong> UI/UX • հետազոտություն, Figma և մատչելիություն</p><p class="chapter-pages"><span class="meta">Էջեր 16–25</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=16">Անգլերեն PDF, էջ 16</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=16">Ռուսերեն PDF, էջ 16</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>04.2</strong> Միջերեսի 17 ոճ • պատկերասրահ և պրակտիկում</p><p class="chapter-pages"><span class="meta">Էջեր 26–43</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=26">Անգլերեն PDF, էջ 26</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=26">Ռուսերեն PDF, էջ 26</a></p></li>
+<li class=""><p class="chapter-title"><strong>05</strong> Ճարտարապետ և Engineering Manager</p><p class="chapter-pages"><span class="meta">Էջեր 44</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=44">Անգլերեն PDF, էջ 44</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=44">Ռուսերեն PDF, էջ 44</a></p></li>
+<li class=""><p class="chapter-title"><strong>06</strong> Ինժեներներ • սերվեր և երեք հաճախորդ</p><p class="chapter-pages"><span class="meta">Էջեր 45</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=45">Անգլերեն PDF, էջ 45</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=45">Ռուսերեն PDF, էջ 45</a></p></li>
+<li class=""><p class="chapter-title"><strong>07</strong> QA • ձեռքով ստուգում և ավտոմատացում</p><p class="chapter-pages"><span class="meta">Էջեր 46</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=46">Անգլերեն PDF, էջ 46</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=46">Ռուսերեն PDF, էջ 46</a></p></li>
+<li class=""><p class="chapter-title"><strong>08</strong> DevOps Engineer և SRE</p><p class="chapter-pages"><span class="meta">Էջեր 47</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=47">Անգլերեն PDF, էջ 47</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=47">Ռուսերեն PDF, էջ 47</a></p></li>
+<li class=""><p class="chapter-title"><strong>09</strong> Կարիերա • ինժեներ և ղեկավար</p><p class="chapter-pages"><span class="meta">Էջեր 48</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=48">Անգլերեն PDF, էջ 48</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=48">Ռուսերեն PDF, էջ 48</a></p></li>
+<li class=""><p class="chapter-title"><strong>10</strong> Google • L3–L11 մակարդակներ</p><p class="chapter-pages"><span class="meta">Էջեր 49</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=49">Անգլերեն PDF, էջ 49</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=49">Ռուսերեն PDF, էջ 49</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>02 · Համակարգչային գիտության հիմունքներ</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>11</strong> Բիթեր, տրամաբանություն և թվեր</p><p class="chapter-pages"><span class="meta">Էջեր 51–54</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=51">Անգլերեն PDF, էջ 51</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=51">Ռուսերեն PDF, էջ 51</a></p></li>
+<li class=""><p class="chapter-title"><strong>12</strong> Պրոցեսոր և խողովակաշար</p><p class="chapter-pages"><span class="meta">Էջեր 55–58</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=55">Անգլերեն PDF, էջ 55</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=55">Ռուսերեն PDF, էջ 55</a></p></li>
+<li class=""><p class="chapter-title"><strong>13</strong> Ասեմբլեր և ֆունկցիաների կանչեր</p><p class="chapter-pages"><span class="meta">Էջեր 59–62</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=59">Անգլերեն PDF, էջ 59</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=59">Ռուսերեն PDF, էջ 59</a></p></li>
+<li class=""><p class="chapter-title"><strong>14</strong> Քեշեր, RAM և տեղայնություն</p><p class="chapter-pages"><span class="meta">Էջեր 63–66</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=63">Անգլերեն PDF, էջ 63</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=63">Ռուսերեն PDF, էջ 63</a></p></li>
+<li class=""><p class="chapter-title"><strong>15</strong> Վիրտուալ հիշողություն և հատկիչ</p><p class="chapter-pages"><span class="meta">Էջեր 67–70</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=67">Անգլերեն PDF, էջ 67</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=67">Ռուսերեն PDF, էջ 67</a></p></li>
+<li class=""><p class="chapter-title"><strong>16</strong> Հոսքեր, կողպեքներ և ատոմիկներ</p><p class="chapter-pages"><span class="meta">Էջեր 71–74</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=71">Անգլերեն PDF, էջ 71</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=71">Ռուսերեն PDF, էջ 71</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>03 · Ծրագրավորում և ալգորիթմներ</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>17</strong> C • ցուցիչներ և սահմաններ</p><p class="chapter-pages"><span class="meta">Էջեր 76–79</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=76">Անգլերեն PDF, էջ 76</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=76">Ռուսերեն PDF, էջ 76</a></p></li>
+<li class=""><p class="chapter-title"><strong>18</strong> C • կյանքի տևողություն և հավաքում</p><p class="chapter-pages"><span class="meta">Էջեր 80–83</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=80">Անգլերեն PDF, էջ 80</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=80">Ռուսերեն PDF, էջ 80</a></p></li>
+<li class=""><p class="chapter-title"><strong>19</strong> C++ • սեփականություն և RAII</p><p class="chapter-pages"><span class="meta">Էջեր 84–87</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=84">Անգլերեն PDF, էջ 84</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=84">Ռուսերեն PDF, էջ 84</a></p></li>
+<li class=""><p class="chapter-title"><strong>20</strong> C++ • կոնտեյներներ և պոլիմորֆիզմ</p><p class="chapter-pages"><span class="meta">Էջեր 88–131</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=88">Անգլերեն PDF, էջ 88</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=88">Ռուսերեն PDF, էջ 88</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>20.1</strong> Բազմահոսքություն և մյութեքսներ C11-ում</p><p class="chapter-pages"><span class="meta">Էջեր 92–93</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=92">Անգլերեն PDF, էջ 92</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=92">Ռուսերեն PDF, էջ 92</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>20.2</strong> Կողպեքներ և համաժամեցում C++-ում</p><p class="chapter-pages"><span class="meta">Էջեր 94–95</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=94">Անգլերեն PDF, էջ 94</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=94">Ռուսերեն PDF, էջ 94</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>20.3</strong> OOAD • օբյեկտակողմնորոշված վերլուծություն և նախագծում</p><p class="chapter-pages"><span class="meta">Էջեր 96–106</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=96">Անգլերեն PDF, էջ 96</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=96">Ռուսերեն PDF, էջ 96</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>20.4</strong> Նախագծման ձևանմուշներ • 22 լուծում և պրակտիկում</p><p class="chapter-pages"><span class="meta">Էջեր 107–131</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=107">Անգլերեն PDF, էջ 107</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=107">Ռուսերեն PDF, էջ 107</a></p></li>
+<li class=""><p class="chapter-title"><strong>21</strong> Ալգորիթմներ • զանգվածներ և հեշավորում</p><p class="chapter-pages"><span class="meta">Էջեր 132–135</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=132">Անգլերեն PDF, էջ 132</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=132">Ռուսերեն PDF, էջ 132</a></p></li>
+<li class=""><p class="chapter-title"><strong>22</strong> Գրաֆներ, ծառեր և դինամիկա</p><p class="chapter-pages"><span class="meta">Էջեր 136–139</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=136">Անգլերեն PDF, էջ 136</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=136">Ռուսերեն PDF, էջ 136</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>04 · JavaScript, V8 և Node.js</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>23</strong> JavaScript • արժեքներ և տեսանելիության տիրույթներ</p><p class="chapter-pages"><span class="meta">Էջեր 141–144</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=141">Անգլերեն PDF, էջ 141</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=141">Ռուսերեն PDF, էջ 141</a></p></li>
+<li class=""><p class="chapter-title"><strong>24</strong> JavaScript • օբյեկտներ և պրոտոտիպեր</p><p class="chapter-pages"><span class="meta">Էջեր 145–148</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=145">Անգլերեն PDF, էջ 145</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=145">Ռուսերեն PDF, էջ 145</a></p></li>
+<li class=""><p class="chapter-title"><strong>25</strong> Promise և ասինխրոն կատարում</p><p class="chapter-pages"><span class="meta">Էջեր 149–152</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=149">Անգլերեն PDF, էջ 149</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=149">Ռուսերեն PDF, էջ 149</a></p></li>
+<li class=""><p class="chapter-title"><strong>26</strong> V8 • տեքստից մինչև բայթկոդ</p><p class="chapter-pages"><span class="meta">Էջեր 153–156</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=153">Անգլերեն PDF, էջ 153</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=153">Ռուսերեն PDF, էջ 153</a></p></li>
+<li class=""><p class="chapter-title"><strong>27</strong> V8 • օբյեկտների ձևեր և inline cache</p><p class="chapter-pages"><span class="meta">Էջեր 157–160</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=157">Անգլերեն PDF, էջ 157</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=157">Ռուսերեն PDF, էջ 157</a></p></li>
+<li class=""><p class="chapter-title"><strong>28</strong> V8 • JIT և ապաօպտիմալացում</p><p class="chapter-pages"><span class="meta">Էջեր 161–164</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=161">Անգլերեն PDF, էջ 161</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=161">Ռուսերեն PDF, էջ 161</a></p></li>
+<li class=""><p class="chapter-title"><strong>29</strong> V8 • աղբահանություն</p><p class="chapter-pages"><span class="meta">Էջեր 165–168</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=165">Անգլերեն PDF, էջ 165</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=165">Ռուսերեն PDF, էջ 165</a></p></li>
+<li class=""><p class="chapter-title"><strong>30</strong> Node.js • իրադարձությունների ցիկլ և libuv</p><p class="chapter-pages"><span class="meta">Էջեր 169–172</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=169">Անգլերեն PDF, էջ 169</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=169">Ռուսերեն PDF, էջ 169</a></p></li>
+<li class=""><p class="chapter-title"><strong>31</strong> Node.js • տվյալների հոսքեր և ծանրաբեռնվածություն</p><p class="chapter-pages"><span class="meta">Էջեր 173–176</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=173">Անգլերեն PDF, էջ 173</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=173">Ռուսերեն PDF, էջ 173</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>05 · Ցանցեր և արձանագրություններ</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>32</strong> DNS, IP, TCP և TLS</p><p class="chapter-pages"><span class="meta">Էջեր 178–181</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=178">Անգլերեն PDF, էջ 178</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=178">Ռուսերեն PDF, էջ 178</a></p></li>
+<li class=""><p class="chapter-title"><strong>33</strong> HTTP • իմաստաբանություն և քեշ</p><p class="chapter-pages"><span class="meta">Էջեր 182–185</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=182">Անգլերեն PDF, էջ 182</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=182">Ռուսերեն PDF, էջ 182</a></p></li>
+<li class=""><p class="chapter-title"><strong>34</strong> HTTP/2, HTTP/3 և QUIC</p><p class="chapter-pages"><span class="meta">Էջեր 186–189</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=186">Անգլերեն PDF, էջ 186</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=186">Ռուսերեն PDF, էջ 186</a></p></li>
+<li class=""><p class="chapter-title"><strong>35</strong> gRPC և Protocol Buffers</p><p class="chapter-pages"><span class="meta">Էջեր 190–193</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=190">Անգլերեն PDF, էջ 190</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=190">Ռուսերեն PDF, էջ 190</a></p></li>
+<li class=""><p class="chapter-title"><strong>36</strong> WebSocket և նստաշրջանի վերականգնում</p><p class="chapter-pages"><span class="meta">Էջեր 194–199</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=194">Անգլերեն PDF, էջ 194</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=194">Ռուսերեն PDF, էջ 194</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>36.1</strong> SSE • իրադարձություններ սերվերից հաճախորդ</p><p class="chapter-pages"><span class="meta">Էջեր 198–199</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=198">Անգլերեն PDF, էջ 198</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=198">Ռուսերեն PDF, էջ 198</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>06 · Տվյալների բազաներ</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>37</strong> SQL • հարաբերություններ և հարցումներ</p><p class="chapter-pages"><span class="meta">Էջեր 201–204</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=201">Անգլերեն PDF, էջ 201</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=201">Ռուսերեն PDF, էջ 201</a></p></li>
+<li class=""><p class="chapter-title"><strong>38</strong> PostgreSQL • ինդեքսներ և պլան</p><p class="chapter-pages"><span class="meta">Էջեր 205–208</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=205">Անգլերեն PDF, էջ 205</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=205">Ռուսերեն PDF, էջ 205</a></p></li>
+<li class=""><p class="chapter-title"><strong>39</strong> PostgreSQL • MVCC և մեկուսացում</p><p class="chapter-pages"><span class="meta">Էջեր 209–216</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=209">Անգլերեն PDF, էջ 209</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=209">Ռուսերեն PDF, էջ 209</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>39.1</strong> PostgreSQL գործարքներ և ACID</p><p class="chapter-pages"><span class="meta">Էջեր 213–214</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=213">Անգլերեն PDF, էջ 213</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=213">Ռուսերեն PDF, էջ 213</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>39.2</strong> Սպասում և փոխադարձ արգելափակում PostgreSQL-ում</p><p class="chapter-pages"><span class="meta">Էջեր 215–216</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=215">Անգլերեն PDF, էջ 215</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=215">Ռուսերեն PDF, էջ 215</a></p></li>
+<li class=""><p class="chapter-title"><strong>40</strong> PostgreSQL • WAL և վերականգնում</p><p class="chapter-pages"><span class="meta">Էջեր 217–220</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=217">Անգլերեն PDF, էջ 217</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=217">Ռուսերեն PDF, էջ 217</a></p></li>
+<li class=""><p class="chapter-title"><strong>41</strong> MongoDB • փաստաթղթի մոդել</p><p class="chapter-pages"><span class="meta">Էջեր 221–224</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=221">Անգլերեն PDF, էջ 221</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=221">Ռուսերեն PDF, էջ 221</a></p></li>
+<li class=""><p class="chapter-title"><strong>42</strong> MongoDB • ռեպլիկաներ և շարդեր</p><p class="chapter-pages"><span class="meta">Էջեր 225–228</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=225">Անգլերեն PDF, էջ 225</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=225">Ռուսերեն PDF, էջ 225</a></p></li>
+<li class=""><p class="chapter-title"><strong>43</strong> Redis • կառուցվածքներ և քեշ</p><p class="chapter-pages"><span class="meta">Էջեր 229–232</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=229">Անգլերեն PDF, էջ 229</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=229">Ռուսերեն PDF, էջ 229</a></p></li>
+<li class=""><p class="chapter-title"><strong>44</strong> Redis • կայունություն և համակարգում</p><p class="chapter-pages"><span class="meta">Էջեր 233–238</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=233">Անգլերեն PDF, էջ 233</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=233">Ռուսերեն PDF, էջ 233</a></p></li>
+<li class=" subsection"><p class="chapter-title"><strong>44.1</strong> CAP թեորեմ և ցանցի բաժանում</p><p class="chapter-pages"><span class="meta">Էջեր 237–238</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=237">Անգլերեն PDF, էջ 237</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=237">Ռուսերեն PDF, էջ 237</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>07 · Backend և հաղորդագրությունների փոխանակում</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>45</strong> RabbitMQ • երթուղավորում և ack</p><p class="chapter-pages"><span class="meta">Էջեր 240–243</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=240">Անգլերեն PDF, էջ 240</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=240">Ռուսերեն PDF, էջ 240</a></p></li>
+<li class=""><p class="chapter-title"><strong>46</strong> RabbitMQ • ճնշում և խափանումներ</p><p class="chapter-pages"><span class="meta">Էջեր 244–247</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=244">Անգլերեն PDF, էջ 244</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=244">Ռուսերեն PDF, էջ 244</a></p></li>
+<li class=""><p class="chapter-title"><strong>47</strong> Kafka • մատյան և խմբեր</p><p class="chapter-pages"><span class="meta">Էջեր 248–251</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=248">Անգլերեն PDF, էջ 248</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=248">Ռուսերեն PDF, էջ 248</a></p></li>
+<li class=""><p class="chapter-title"><strong>48</strong> Kafka • ռեպլիկացիա և գործարքներ</p><p class="chapter-pages"><span class="meta">Էջեր 252–255</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=252">Անգլերեն PDF, էջ 252</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=252">Ռուսերեն PDF, էջ 252</a></p></li>
+<li class=""><p class="chapter-title"><strong>49</strong> Backend • կրկնվող գործողություններ</p><p class="chapter-pages"><span class="meta">Էջեր 256–259</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=256">Անգլերեն PDF, էջ 256</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=256">Ռուսերեն PDF, էջ 256</a></p></li>
+<li class=""><p class="chapter-title"><strong>50</strong> Outbox, CDC և սագաներ</p><p class="chapter-pages"><span class="meta">Էջեր 260–263</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=260">Անգլերեն PDF, էջ 260</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=260">Ռուսերեն PDF, էջ 260</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>08 · Համակարգերի նախագծում</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>51</strong> Համաձայնեցվածություն և կոնսենսուս</p><p class="chapter-pages"><span class="meta">Էջեր 265–268</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=265">Անգլերեն PDF, էջ 265</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=265">Ռուսերեն PDF, էջ 265</a></p></li>
+<li class=""><p class="chapter-title"><strong>52</strong> Ծանրաբեռնվածություն, հերթեր և սահմանաչափեր</p><p class="chapter-pages"><span class="meta">Էջեր 269–272</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=269">Անգլերեն PDF, էջ 269</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=269">Ռուսերեն PDF, էջ 269</a></p></li>
+<li class=""><p class="chapter-title"><strong>53</strong> Դիտարկելիություն և միջադեպի վերլուծություն</p><p class="chapter-pages"><span class="meta">Էջեր 273–276</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=273">Անգլերեն PDF, էջ 273</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=273">Ռուսերեն PDF, էջ 273</a></p></li>
+<li class=""><p class="chapter-title"><strong>54</strong> System Design • հավելվածների հավաքման ծառայություն</p><p class="chapter-pages"><span class="meta">Էջեր 277–280</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=277">Անգլերեն PDF, էջ 277</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=277">Ռուսերեն PDF, էջ 277</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>09 · Git, CI/CD և Docker</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>55</strong> DevOps • փոփոխության ուղի</p><p class="chapter-pages"><span class="meta">Էջեր 282–284</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=282">Անգլերեն PDF, էջ 282</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=282">Ռուսերեն PDF, էջ 282</a></p></li>
+<li class=""><p class="chapter-title"><strong>56</strong> Jira • հարցումից մինչև ստուգում</p><p class="chapter-pages"><span class="meta">Էջեր 285–287</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=285">Անգլերեն PDF, էջ 285</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=285">Ռուսերեն PDF, էջ 285</a></p></li>
+<li class=""><p class="chapter-title"><strong>57</strong> Git • ֆայլի երեք վիճակ</p><p class="chapter-pages"><span class="meta">Էջեր 288–290</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=288">Անգլերեն PDF, էջ 288</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=288">Ռուսերեն PDF, էջ 288</a></p></li>
+<li class=""><p class="chapter-title"><strong>58</strong> GitHub • ստուգում միաձուլումից առաջ</p><p class="chapter-pages"><span class="meta">Էջեր 291–293</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=291">Անգլերեն PDF, էջ 291</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=291">Ռուսերեն PDF, էջ 291</a></p></li>
+<li class=""><p class="chapter-title"><strong>59</strong> GitLab • առաջադրանքներ և կախվածություններ</p><p class="chapter-pages"><span class="meta">Էջեր 294–296</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=294">Անգլերեն PDF, էջ 294</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=294">Ռուսերեն PDF, էջ 294</a></p></li>
+<li class=""><p class="chapter-title"><strong>60</strong> CI • անընդհատ ինտեգրում</p><p class="chapter-pages"><span class="meta">Էջեր 297–299</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=297">Անգլերեն PDF, էջ 297</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=297">Ռուսերեն PDF, էջ 297</a></p></li>
+<li class=""><p class="chapter-title"><strong>61</strong> CD • անվտանգ թողարկում</p><p class="chapter-pages"><span class="meta">Էջեր 300–302</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=300">Անգլերեն PDF, էջ 300</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=300">Ռուսերեն PDF, էջ 300</a></p></li>
+<li class=""><p class="chapter-title"><strong>62</strong> Docker • պատկեր և կոնտեյներ</p><p class="chapter-pages"><span class="meta">Էջեր 303–305</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=303">Անգլերեն PDF, էջ 303</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=303">Ռուսերեն PDF, էջ 303</a></p></li>
+<li class=""><p class="chapter-title"><strong>63</strong> Docker Compose • ցանց և տվյալներ</p><p class="chapter-pages"><span class="meta">Էջեր 306–308</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=306">Անգլերեն PDF, էջ 306</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=306">Ռուսերեն PDF, էջ 306</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>10 · Kubernetes</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>64</strong> Kubernetes • նկարագրությունից մինչև գործարկում</p><p class="chapter-pages"><span class="meta">Էջեր 310–312</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=310">Անգլերեն PDF, էջ 310</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=310">Ռուսերեն PDF, էջ 310</a></p></li>
+<li class=""><p class="chapter-title"><strong>65</strong> Kubernetes • Service և ստուգումներ</p><p class="chapter-pages"><span class="meta">Էջեր 313–315</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=313">Անգլերեն PDF, էջ 313</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=313">Ռուսերեն PDF, էջ 313</a></p></li>
+<li class=""><p class="chapter-title"><strong>66</strong> Kubernetes • ռեսուրսներ և տեղաբաշխում</p><p class="chapter-pages"><span class="meta">Էջեր 316–318</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=316">Անգլերեն PDF, էջ 316</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=316">Ռուսերեն PDF, էջ 316</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>11 · Դիտարկելիություն և SRE</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>67</strong> Prometheus • հաշվիչից մինչև սխալների բաժին</p><p class="chapter-pages"><span class="meta">Էջեր 320–322</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=320">Անգլերեն PDF, էջ 320</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=320">Ռուսերեն PDF, էջ 320</a></p></li>
+<li class=""><p class="chapter-title"><strong>68</strong> Grafana • գրաֆիկներ և ծանուցումներ</p><p class="chapter-pages"><span class="meta">Էջեր 323–325</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=323">Անգլերեն PDF, էջ 323</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=323">Ռուսերեն PDF, էջ 323</a></p></li>
+<li class=""><p class="chapter-title"><strong>69</strong> Elasticsearch • որոնում մատյաններում</p><p class="chapter-pages"><span class="meta">Էջեր 326–328</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=326">Անգլերեն PDF, էջ 326</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=326">Ռուսերեն PDF, էջ 326</a></p></li>
+<li class=""><p class="chapter-title"><strong>70</strong> Datadog • ազդանշանից մինչև հարցում</p><p class="chapter-pages"><span class="meta">Էջեր 329–331</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=329">Անգլերեն PDF, էջ 329</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=329">Ռուսերեն PDF, էջ 329</a></p></li>
+<li class=""><p class="chapter-title"><strong>71</strong> SRE • սխալների բյուջե</p><p class="chapter-pages"><span class="meta">Էջեր 332–334</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=332">Անգլերեն PDF, էջ 332</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=332">Ռուսերեն PDF, էջ 332</a></p></li>
+<li class=""><p class="chapter-title"><strong>72</strong> SRE • միջադեպի կառավարում</p><p class="chapter-pages"><span class="meta">Էջեր 335–337</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=335">Անգլերեն PDF, էջ 335</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=335">Ռուսերեն PDF, էջ 335</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>12 · Նախագիծ գաղափարից մինչև գործարկում</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>73</strong> Հարցազրույցներից մինչև պահանջներ</p><p class="chapter-pages"><span class="meta">Էջեր 339</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=339">Անգլերեն PDF, էջ 339</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=339">Ռուսերեն PDF, էջ 339</a></p></li>
+<li class=""><p class="chapter-title"><strong>74</strong> Դիզայն • էկրանից մինչև պայմանագիր</p><p class="chapter-pages"><span class="meta">Էջեր 340</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=340">Անգլերեն PDF, էջ 340</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=340">Ռուսերեն PDF, էջ 340</a></p></li>
+<li class=""><p class="chapter-title"><strong>75</strong> Իրականացում • առաջադրանքից մինչև հավաքում</p><p class="chapter-pages"><span class="meta">Էջեր 341</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=341">Անգլերեն PDF, էջ 341</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=341">Ռուսերեն PDF, էջ 341</a></p></li>
+<li class=""><p class="chapter-title"><strong>76</strong> Թողարկում • չորս մատակարարում</p><p class="chapter-pages"><span class="meta">Էջեր 342</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=342">Անգլերեն PDF, էջ 342</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=342">Ռուսերեն PDF, էջ 342</a></p></li>
+<li class=""><p class="chapter-title"><strong>77</strong> Seatline • ճարտարապետության ընտրություն</p><p class="chapter-pages"><span class="meta">Էջեր 343</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=343">Անգլերեն PDF, էջ 343</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=343">Ռուսերեն PDF, էջ 343</a></p></li>
+<li class=""><p class="chapter-title"><strong>78</strong> Seatline • սինխրոն ամրագրում</p><p class="chapter-pages"><span class="meta">Էջեր 344</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=344">Անգլերեն PDF, էջ 344</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=344">Ռուսերեն PDF, էջ 344</a></p></li>
+<li class=""><p class="chapter-title"><strong>79</strong> Seatline • ասինխրոն տրամադրում</p><p class="chapter-pages"><span class="meta">Էջեր 345</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=345">Անգլերեն PDF, էջ 345</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=345">Ռուսերեն PDF, էջ 345</a></p></li>
+<li class=""><p class="chapter-title"><strong>80</strong> Seatline • ստուգում գործարկումից առաջ</p><p class="chapter-pages"><span class="meta">Էջեր 346–350</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=346">Անգլերեն PDF, էջ 346</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=346">Ռուսերեն PDF, էջ 346</a></p></li>
+</ul></details>
+<details class="contents-part paper-card" open>
+<summary>13 · ԱԲ, գործակալներ և փոքր թիմեր</summary>
+<ul class="chapter-list">
+<li class=""><p class="chapter-title"><strong>81</strong> ԱԲ և լեզվական մոդելներ</p><p class="chapter-pages"><span class="meta">Էջեր 352–353</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=352">Անգլերեն PDF, էջ 352</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=352">Ռուսերեն PDF, էջ 352</a></p></li>
+<li class=""><p class="chapter-title"><strong>82</strong> Ինչպես է աշխատում ԱԲ գործակալը</p><p class="chapter-pages"><span class="meta">Էջեր 354–355</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=354">Անգլերեն PDF, էջ 354</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=354">Ռուսերեն PDF, էջ 354</a></p></li>
+<li class=""><p class="chapter-title"><strong>83</strong> Մուտքի սահմաններ և գործողությունների վերահսկում</p><p class="chapter-pages"><span class="meta">Էջեր 356–357</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=356">Անգլերեն PDF, էջ 356</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=356">Ռուսերեն PDF, էջ 356</a></p></li>
+<li class=""><p class="chapter-title"><strong>84</strong> Ինչ է փոխվում ինժեների աշխատանքում</p><p class="chapter-pages"><span class="meta">Էջեր 358–359</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=358">Անգլերեն PDF, էջ 358</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=358">Ռուսերեն PDF, էջ 358</a></p></li>
+<li class=""><p class="chapter-title"><strong>85</strong> Մեկ ինժեներ գաղափարից մինչև նախատիպ</p><p class="chapter-pages"><span class="meta">Էջեր 360–361</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=360">Անգլերեն PDF, էջ 360</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=360">Ռուսերեն PDF, էջ 360</a></p></li>
+<li class=""><p class="chapter-title"><strong>86</strong> Իրականացում և թողարկում մենակ</p><p class="chapter-pages"><span class="meta">Էջեր 362–363</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=362">Անգլերեն PDF, էջ 362</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=362">Ռուսերեն PDF, էջ 362</a></p></li>
+<li class=""><p class="chapter-title"><strong>87</strong> Փոքր թիմ և մի քանի գործակալ</p><p class="chapter-pages"><span class="meta">Էջեր 364–365</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=364">Անգլերեն PDF, էջ 364</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=364">Ռուսերեն PDF, էջ 364</a></p></li>
+<li class=""><p class="chapter-title"><strong>88</strong> Որակ, տնտեսություն և պատասխանատվություն</p><p class="chapter-pages"><span class="meta">Էջեր 366–367</span></p><p class="chapter-links"><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=366">Անգլերեն PDF, էջ 366</a><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=366">Ռուսերեն PDF, էջ 366</a></p></li>
+</ul></details>
+        </div>
+        <p class="empty-state" id="contents-empty" hidden data-i18n="emptySearch">Ոչինչ չի գտնվել։ Փորձեք այլ բառ կամ մաքրեք որոնումը։</p>
+        <noscript>
+          <div class="noscript-note">
+            <p>Առանց JavaScript-ի բացեք PDF-ի բովանդակությունը.</p>
+            <p><a href="downloads/From_CPU_to_Real_Product_EN.pdf#page=3">English contents, page 3</a></p>
+            <p><a href="downloads/From_CPU_to_Real_Product_RU.pdf#page=3">Русское содержание, страница 3</a></p>
+          </div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="brand-title">From CPU to Real Product</p>
+        <p data-i18n="footerBy">Հեղինակ՝ Aram Minasyan</p>
+        <p class="footer-note" data-i18n="footerNote">Անվճար PDF անգլերեն և ռուսերեն։</p>
+      </div>
+      <nav class="footer-col" data-i18n-aria="footerNav" aria-label="Էջեր">
+        <p class="footer-heading" data-i18n="footerNav">Էջեր</p>
+        <ul class="footer-nav">
+          <li><a href="index.html" data-i18n="navHome">Գլխավոր</a></li>
+          <li><a href="book.html" data-i18n="navBook">Գրքի մասին</a></li>
+          <li><a href="contents.html" data-i18n="navContents">Բովանդակություն</a></li>
+          <li><a href="author.html" data-i18n="navAuthor">Հեղինակ</a></li>
+          <li><a href="downloads.html" data-i18n="navDownloads">Ներբեռնում</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-heading" data-i18n="footerLang">Լեզու</p>
+        <ul class="footer-lang">
+          <li><button type="button" data-lang="hy">Հայերեն</button></li>
+          <li><button type="button" data-lang="en">English</button></li>
+          <li><button type="button" data-lang="ru">Русский</button></li>
+        </ul>
+        <p class="footer-heading" data-i18n="footerSocial">Կապ</p>
+        <ul class="footer-social">
+          <li><a href="https://www.linkedin.com/in/aram47/" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://medium.com/@aram.minasyan.00" rel="noopener">Medium</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© <span id="year">2026</span> Aram Minasyan</p>
+    </div>
+  </footer>
+  <script src="js/data/i18n.js" defer></script>
+  <script src="js/data/contents-data.js" defer></script>
+  <script src="js/language.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/contents.js" defer></script>
+  <script src="js/downloads.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

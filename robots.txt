@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://from-cpu-to-real-product.netlify.app/sitemap.xml

@@ -1,0 +1,50 @@
+:root {
+  --color-ink: #12283a;
+  --color-navy: #10283c;
+  --color-deep-navy: #081522;
+  --color-paper: #fffefa;
+  --color-paper-dark: #f1e9da;
+  --color-copper: #b74f22;
+  --color-copper-light: #f0a76e;
+  --color-teal: #135a61;
+  --color-mint: #7ddbc8;
+  --color-muted: #435769;
+  --color-on-dark: #e7eef1;
+  --color-on-dark-muted: #c3d0d6;
+  --color-border: #bcc9c9;
+  --color-white: #ffffff;
+  --color-focus: #b74f22;
+  --color-link: #135a61;
+  --color-link-hover: #b74f22;
+  --color-link-underline: rgba(19, 90, 97, 0.42);
+
+  --font-serif: "Noto Serif", "Noto Serif Armenian", "Times New Roman", serif;
+  --font-sans: "Noto Sans", "Noto Sans Armenian", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+
+  --shadow-raise: 0 1px 0 rgba(255, 255, 255, 0.55) inset, 0 8px 18px rgba(8, 21, 34, 0.16);
+  --shadow-press: 0 2px 4px rgba(8, 21, 34, 0.22) inset;
+  --shadow-paper: 0 10px 24px rgba(8, 21, 34, 0.1);
+  --shadow-book: 18px 28px 40px rgba(8, 21, 34, 0.38);
+
+  --header-height: 84px;
+  --content-width: 1120px;
+  --measure: 66ch;
+
+  --duration: 180ms;
+  --ease: ease;
+}
